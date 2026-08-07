@@ -1,0 +1,6 @@
+*.apk
+target/
+.gemini/
+scratch/
+__pycache__/
+*.pyc
