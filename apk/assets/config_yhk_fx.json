@@ -1,0 +1,30 @@
+﻿{
+  "a485":{
+    "name": "485",
+    "path":"/dev/ttyS0",
+    "node": "/dev/extern485_device",
+    "length":10,
+    "on":"on",
+    "off":"off"
+  },
+  "zigbee":{
+    "name": "网关",
+    "path":"/dev/ttyS5"
+  },
+  "aux":{
+    "name":"aux",
+    "node":"/dev/mic_device",
+    "on":"on",
+    "off":"off",
+    "length":10
+  },
+  "trumpet":{
+    "name":"大小喇叭",
+    "node":"/dev/check_zero_device",
+    "on":"2 on",
+    "off":"2 off",
+    "length":15,
+    "onRead":"1",
+    "text":"默认contains(0)=off小喇叭,contains(1)=on表示大喇叭"
+  }
+}

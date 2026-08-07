@@ -1,0 +1,67 @@
+﻿[
+  {
+    "name":"筒灯",
+    "id":"0",
+    "deviceCategory": "kg"
+  },
+  {
+    "name":"射灯",
+    "id":"1",
+    "deviceCategory": "kg"
+  },
+  {
+    "name":"廊灯",
+    "id":"2",
+    "deviceCategory": "kg"
+  },
+  {
+    "name":"廊灯",
+    "id":"3",
+    "deviceCategory": "kg"
+  },
+  {
+    "name":"廊灯",
+    "id":"4",
+    "deviceCategory": "kg"
+  },
+  {
+    "name":"台灯",
+    "id":"5",
+    "deviceCategory": "kg"
+  },
+  {
+    "name":"灯带",
+    "id":"6",
+    "deviceCategory": "kg"
+  },
+  {
+    "name":"阳台灯",
+    "id":"7",
+    "deviceCategory": "kg"
+  },
+  {
+    "name":"壁灯",
+    "id":"8",
+    "deviceCategory": "kg"
+  },
+  {
+    "name":"卫浴灯",
+    "id":"9",
+    "deviceCategory": "kg"
+  },
+  {
+    "name":"格栅灯",
+    "id":"10",
+    "deviceCategory": "kg"
+  },
+  {
+    "name":"格栅灯",
+    "id":"11",
+    "deviceCategory": "kg"
+  },
+  {
+    "name":"格栅灯",
+    "id":"12",
+    "deviceCategory": "kg"
+  }
+]

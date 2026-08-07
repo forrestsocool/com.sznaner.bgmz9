@@ -1,0 +1,356 @@
+﻿[
+  {
+    "name":"筒灯",
+    "id":"01",
+    "deviceCategory": "kg",
+    "index" : 100
+  },
+  {
+    "name":"射灯",
+    "id":"02",
+    "deviceCategory": "kg",
+    "index" : 101
+  },
+  {
+    "name":"廊灯",
+    "id":"03",
+    "deviceCategory": "kg",
+    "index" : 102
+  },
+  {
+    "name":"台灯",
+    "id":"04",
+    "deviceCategory": "kg",
+    "index" : 103
+  },
+  {
+    "name":"灯带",
+    "id":"05",
+    "deviceCategory": "kg",
+    "index" : 104
+  },
+  {
+    "name":"阳台灯",
+    "id":"06",
+    "deviceCategory": "kg",
+    "index" : 105
+  },
+  {
+    "name":"壁灯",
+    "id":"07",
+    "deviceCategory": "kg",
+    "index" : 106
+  },
+  {
+    "name":"卫浴灯",
+    "id":"09",
+    "deviceCategory": "kg",
+    "index" : 107
+  },
+  {
+    "name":"格栅灯",
+    "id":"0A",
+    "deviceCategory": "kg",
+    "index" : 108
+  },
+  {
+    "name":"折叠灯",
+    "id":"0B",
+    "deviceCategory": "kg",
+    "index" : 109
+  },
+  {
+    "name":"阅读灯",
+    "id":"0C",
+    "deviceCategory": "kg",
+    "index" : 110
+  },
+  {
+    "name":"吊灯",
+    "id":"0D",
+    "deviceCategory": "kg",
+    "index" : 111
+  },
+  {
+    "name":"柜灯",
+    "id":"0E",
+    "deviceCategory": "kg",
+    "index" : 112
+  },
+  {
+    "name":"磁吸灯",
+    "id":"0F",
+    "deviceCategory": "kg",
+    "index" : 113
+  },
+  {
+    "name":"背景灯",
+    "id":"11",
+    "deviceCategory": "kg",
+    "index" : 114
+  },
+  {
+    "name":"氛围灯",
+    "id":"12",
+    "deviceCategory": "kg",
+    "index" : 115
+  },
+  {
+    "name":"泛光灯",
+    "id":"13",
+    "deviceCategory": "kg",
+    "index" : 116
+  },
+  {
+    "name":"餐厅灯",
+    "id":"14",
+    "deviceCategory": "kg",
+    "index" : 117
+  },
+  {
+    "name":"厨房灯",
+    "id":"15",
+    "deviceCategory": "kg",
+    "index" : 118
+  },
+  {
+    "name":"客厅灯",
+    "id":"16",
+    "deviceCategory": "kg",
+    "index" : 119
+  },
+  {
+    "name":"卧室灯",
+    "id":"17",
+    "deviceCategory": "kg",
+    "index" : 120
+  },
+  {
+    "name":"排气扇",
+    "id":"29",
+    "deviceCategory": "kg",
+    "index" : 121
+  },
+  {
+    "name":"情景灯",
+    "id":"2A",
+    "deviceCategory": "kg",
+    "index" : 122
+  },
+  {
+    "name":"请勿打扰",
+    "id":"31",
+    "deviceCategory": "ft",
+    "index" : 123
+  },
+  {
+    "name":"房间清理",
+    "id":"32",
+    "deviceCategory": "ft",
+    "index" : 124
+  },
+  {
+    "name":"预约退房",
+    "id":"34",
+    "deviceCategory": "ft",
+    "index" : 125
+  },
+  {
+    "name":"服务呼叫",
+    "id":"35",
+    "deviceCategory": "ft",
+    "index" : 126
+  },
+  {
+    "name":"呼叫前台",
+    "id":"36",
+    "deviceCategory": "ft",
+    "index" : 127
+  },
+  {
+    "name":"电视",
+    "id":"51",
+    "deviceCategory": "tv",
+    "index" : 128
+  },
+  {
+    "name":"空调",
+    "id":"E1",
+    "deviceCategory": "kt",
+    "index" : 129
+  },
+  {
+    "name":"窗帘",
+    "id":"A1",
+    "deviceCategory": "cl",
+    "index" : 130
+  },
+  {
+    "name":"纱帘",
+    "id":"A2",
+    "deviceCategory": "cl",
+    "index" : 131
+  },
+  {
+    "name":"蜂巢帘",
+    "id":"A9",
+    "deviceCategory": "cl",
+    "index" : 132
+  },
+  {
+    "name":"遮阳帘",
+    "id":"AA",
+    "deviceCategory": "cl",
+    "index" : 133
+  },
+  {
+    "name":"欢迎模式",
+    "id":"B1",
+    "deviceCategory": "scene",
+    "index" : 134
+  },
+  {
+    "name":"离开模式",
+    "id":"B2",
+    "deviceCategory": "scene",
+    "index" : 135
+  },
+  {
+    "name":"睡眠模式",
+    "id":"B3",
+    "deviceCategory": "scene",
+    "index" : 136
+  },
+  {
+    "name":"起床模式",
+    "id":"B4",
+    "deviceCategory": "scene",
+    "index" : 137
+  },
+  {
+    "name":"影院模式",
+    "id":"B5",
+    "deviceCategory": "scene",
+    "index" : 138
+  },
+  {
+    "name":"会客模式",
+    "id":"B6",
+    "deviceCategory": "scene",
+    "index" : 139
+  },
+  {
+    "name":"休闲模式",
+    "id":"B7",
+    "deviceCategory": "scene",
+    "index" : 140
+  },
+  {
+    "name":"春天模式",
+    "id":"B9",
+    "deviceCategory": "scene",
+    "index" : 141
+  },
+  {
+    "name":"夏天模式",
+    "id":"BA",
+    "deviceCategory": "scene",
+    "index" : 142
+  },
+  {
+    "name":"秋天模式",
+    "id":"BB",
+    "deviceCategory": "scene",
+    "index" : 143
+  },
+  {
+    "name":"冬天模式",
+    "id":"BC",
+    "deviceCategory": "scene",
+    "index" : 144
+  },
+  {
+    "name":"全开模式",
+    "id":"BD",
+    "deviceCategory": "scene",
+    "index" : 145
+  },
+  {
+    "name":"全关模式",
+    "id":"BE",
+    "deviceCategory": "scene",
+    "index" : 146
+  },
+  {
+    "name":"继电器一",
+    "id":"C1",
+    "deviceCategory": "jdq",
+    "index" : 0
+  },
+  {
+    "name":"继电器二",
+    "id":"C2",
+    "deviceCategory": "jdq",
+    "index" : 1
+  },
+  {
+    "name":"继电器三",
+    "id":"C3",
+    "deviceCategory": "jdq",
+    "index" : 2
+  },
+  {
+    "name":"继电器四",
+    "id":"C4",
+    "deviceCategory": "jdq",
+    "index" : 3
+  },
+  {
+    "name":"继电器五",
+    "id":"C5",
+    "deviceCategory": "jdq",
+    "index" : 4
+  },
+  {
+    "name":"继电器六",
+    "id":"C6",
+    "deviceCategory": "jdq",
+    "index" : 5
+  },
+  {
+    "name":"继电器七",
+    "id":"C7",
+    "deviceCategory": "jdq",
+    "index" : 6
+  },
+  {
+    "name":"继电器八",
+    "id":"C8",
+    "deviceCategory": "jdq",
+    "index" : 7
+  },
+  {
+    "name":"继电器九",
+    "id":"C9",
+    "deviceCategory": "jdq",
+    "index" : 8
+  },
+  {
+    "name":"继电器十",
+    "id":"CA",
+    "deviceCategory": "jdq",
+    "index" : 9
+  },
+  {
+    "name":"继电器十一",
+    "id":"CB",
+    "deviceCategory": "jdq",
+    "index" : 10
+  },
+  {
+    "name":"继电器十二",
+    "id":"CC",
+    "deviceCategory": "jdq",
+    "index" : 11
+  }
+]

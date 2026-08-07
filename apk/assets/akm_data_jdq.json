@@ -1,0 +1,74 @@
+﻿[
+  {
+    "name":"设备一",
+    "id":"C1",
+    "deviceCategory": "jdq",
+    "index" : 0
+  },
+  {
+    "name":"设备二",
+    "id":"C2",
+    "deviceCategory": "jdq",
+    "index" : 1
+  },
+  {
+    "name":"设备三",
+    "id":"C3",
+    "deviceCategory": "jdq",
+    "index" : 2
+  },
+  {
+    "name":"设备四",
+    "id":"C4",
+    "deviceCategory": "jdq",
+    "index" : 3
+  },
+  {
+    "name":"设备五",
+    "id":"C5",
+    "deviceCategory": "jdq",
+    "index" : 4
+  },
+  {
+    "name":"设备六",
+    "id":"C6",
+    "deviceCategory": "jdq",
+    "index" : 5
+  },
+  {
+    "name":"设备七",
+    "id":"C7",
+    "deviceCategory": "jdq",
+    "index" : 6
+  },
+  {
+    "name":"设备八",
+    "id":"C8",
+    "deviceCategory": "jdq",
+    "index" : 7
+  },
+  {
+    "name":"设备九",
+    "id":"C9",
+    "deviceCategory": "jdq",
+    "index" : 8
+  },
+  {
+    "name":"设备十",
+    "id":"CA",
+    "deviceCategory": "jdq",
+    "index" : 9
+  },
+  {
+    "name":"设备十一",
+    "id":"CB",
+    "deviceCategory": "jdq",
+    "index" : 10
+  },
+  {
+    "name":"设备十二",
+    "id":"CC",
+    "deviceCategory": "jdq",
+    "index" : 11
+  }
+]

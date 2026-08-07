@@ -1,0 +1,35 @@
+﻿[
+  {
+    "name":"",
+    "id":"01",
+    "type": "2",
+    "value" : "",
+    "valueName" : "",
+    "haveArrow": true
+  },
+  {
+    "name":"",
+    "id":"02",
+    "type": "2",
+    "value" : "",
+    "valueName" : "",
+    "haveArrow": true
+  },
+  {
+    "name":"",
+    "id":"03",
+    "type": "1",
+    "value" : "L2",
+    "valueName" : "L2",
+    "haveArrow": false
+  },
+  {
+    "name":"",
+    "id":"04",
+    "type": "1",
+    "value" : "L1",
+    "valueName" : "L1",
+    "haveArrow": false
+  }
+
+]

@@ -1,0 +1,53 @@
+﻿{
+  "a485":{
+    "name": "485",
+    "path":"/dev/ttyS0",
+    "node": "/dev/extern485_device",
+    "length":10,
+    "on":"on",
+    "off":"off"
+  },
+  "zigbee":{
+    "name": "网关",
+    "path":"/dev/ttyS5"
+  },
+  "aux":{
+    "name":"aux",
+    "node":"/dev/mic_device",
+    "length":10,
+    "on":"on",
+    "off":"off"
+  },
+  "trumpet":{
+    "name":"大小喇叭",
+    "node":"/dev/check_zero_device",
+    "length":40,
+    "on":"3 on",
+    "off":"3 off",
+    "onRead":"gpio3:1"
+  },
+  "led":{
+    "name":"旋钮灯光",
+    "node":"/dev/check_zero_device",
+    "length":40,
+    "on":"5 on",
+    "off":"5 off",
+    "onRead":"gpio5:1"
+  },
+  "switch1":{
+    "path":"继电器2",
+    "node":"/dev/check_zero_device",
+    "length":40,
+    "on":"2 on",
+    "off":"2 off",
+    "onRead":"gpio2:1"
+  },
+  "switch2":{
+    "path":"继电器1",
+    "node":"/dev/check_zero_device",
+    "length":40,
+    "on":"1 on",
+    "off":"1 off",
+    "onRead":"gpio1:1"
+  }
+}

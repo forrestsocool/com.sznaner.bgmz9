@@ -1,0 +1,12 @@
+[
+   {"model_b":"lumi.light",
+    "model":"lumi.light.aqcn02",
+    "attrs":["power_status","colour_temperature","light_level","device_i_am","device_lqi"]},
+   {"model_b":"lumi.acpartner",
+    "model":"lumi.acpartner.v3",
+    "attrs":["ac_load_power","device_wifi_rssi","ac_state","system_volume","relay_status","alarm_status","cost_energy","alarm_bell_volume","alarm_bell_index","on_off_status","ovt_threshold","ovp_threshold","over_temperature","over_power"]},
+   {"model_b":"lumi.ctrl_ln2",
+    "model":"lumi.switch.b2nacn02",
+    "attrs":["disable_btn1","disable_btn0","switch_both_status","cost_energy","ctrl_ch0_status","ctrl_ch1_status","load_power","device_i_am","load_voltage","status_ch1","status_ch0"]}
+
+]

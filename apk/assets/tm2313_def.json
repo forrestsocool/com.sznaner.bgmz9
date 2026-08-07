@@ -1,0 +1,37 @@
+﻿{
+  "selLocal" : true,
+  "roomLocal": {
+    "volume": 27,
+    "volumeMax": 42,
+
+    "volumeLRMax": 31,
+    "volumeL1": 28,
+    "volumeR1": 28,
+
+    "volumeL2": 28,
+    "volumeR2": 28,
+
+    "volumeHigh": 8,
+    "volumeLow": 8,
+    "volumeHighLowMax": 15,
+
+    "mode": 0
+  },
+  "roomAux": {
+    "volume": 25,
+    "volumeMax": 38,
+
+    "volumeLRMax": 31,
+    "volumeL1": 28,
+    "volumeR1": 28,
+
+    "volumeL2": 28,
+    "volumeR2": 28,
+
+    "volumeHigh": 8,
+    "volumeLow": 8,
+    "volumeHighLowMax": 15,
+
+    "mode": 0
+  }
+}

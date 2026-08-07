@@ -1,0 +1,36 @@
+﻿{
+  "a485":{
+    "name": "485",
+    "path":"/dev/ttyS0",
+    "node": "/dev/extern485_device",
+    "length":10,
+    "on":"on",
+    "off":"off"
+  },
+  "aux":{
+    "name":"aux",
+    "node":"/dev/aux_device",
+    "on":"aux",
+    "length":10,
+    "off":"local"
+  },
+  "hdmi":{
+    "name":"hdmi",
+    "node":"/dev/hdmi_device",
+    "on":"hdmi",
+    "length":10,
+    "off":"local"
+  },
+  "mcu":{
+    "name":"mcu定时开关机",
+    "node":"/dev/mcu_device",
+    "text":"自动开机功能，写入字符串xx,yy（中间隔着逗号）xx代表小时,yy代表分钟，xx小于等于256,yy小于等于60。写完需要app调用关机接口关机"
+  },
+  "mic":{
+    "name":"麦克风开关",
+    "node":"/dev/mic_device",
+    "on":"on",
+    "length":10,
+    "off":"off"
+  }
+}

@@ -1,0 +1,67 @@
+﻿[
+  {
+    "name":"",
+    "id":"01",
+    "type": "1",
+    "value" : "A1",
+    "valueName" : "L1",
+    "haveArrow": true
+  },
+  {
+    "name":"",
+    "id":"02",
+    "type": "1",
+    "value" : "A2",
+    "valueName" : "L2",
+    "haveArrow": true
+  },
+  {
+    "name":"",
+    "id":"03",
+    "type": "1",
+    "value" : "A3",
+    "valueName" : "L3",
+    "haveArrow": true
+  },
+  {
+    "name":"",
+    "id":"04",
+    "type": "0",
+    "value" : "",
+    "valueName" : "",
+    "haveArrow": true
+  },
+  {
+    "name":"",
+    "id":"05",
+    "type": "0",
+    "value" : "",
+    "valueName" : "",
+    "haveArrow": true
+  },
+  {
+    "name":"",
+    "id":"06",
+    "type": "0",
+    "value" : "",
+    "valueName" : "",
+    "haveArrow": true
+  },
+  {
+    "name":"",
+    "id":"07",
+    "type": "0",
+    "value" : "",
+    "valueName" : "",
+    "haveArrow": true
+  },
+  {
+    "name":"",
+    "id":"08",
+    "type": "0",
+    "value" : "",
+    "valueName" : "",
+    "haveArrow": true
+  }
+
+]

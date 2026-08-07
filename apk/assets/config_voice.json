@@ -1,0 +1,27 @@
+﻿[
+  {
+    "name":"极低",
+    "index":0,
+    "threshold": "0.171"
+  },
+  {
+    "name":"低",
+    "index":1,
+    "threshold": "0.2"
+  },
+  {
+    "name":"中(推荐)",
+    "index":2,
+    "threshold": "0.25"
+  },
+  {
+    "name":"高",
+    "index":3,
+    "threshold": "0.3"
+  },
+  {
+    "name":"极高",
+    "index":4,
+    "threshold": "0.35"
+  }
+]
